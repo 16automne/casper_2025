@@ -1,1 +1,63 @@
-/* main.scss *//*# sourceMappingURL=main.css.map */
+/* main.scss */
+/* common.scss */
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap");
+body {
+  font-family: "Noto Sans KR", sans-serif;
+  font-size: 12px;
+  color: #333;
+  background: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+address {
+  font-style: normal;
+}
+
+.h_on {
+  background: rgba(255, 255, 255, 0.9) !important;
+}
+
+.h_txt_color {
+  color: #333 !important;
+}
+
+main {
+  overflow: hidden;
+  clear: both;
+}
+main > #movie {
+  height: 100vh;
+  background: #ccc;
+}
+main > #movie > video {
+  width: 100%;
+}
+main > #top3 {
+  height: 1146px;
+  background: rgb(170, 53, 53);
+}
+main > #intro {
+  height: 1146px;
+  background: rgb(170, 104, 53);
+}
+main > #test_drive {
+  height: 1146px;
+  background: rgb(170, 170, 53);
+}
+main > #event {
+  height: 1146px;
+  background: rgb(53, 170, 53);
+}
+main > #buy {
+  height: 1146px;
+  background: rgb(53, 121, 170);
+}
+main > #customer {
+  height: 1146px;
+  background: rgb(133, 53, 170);
+}/*# sourceMappingURL=main.css.map */

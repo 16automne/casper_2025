@@ -1,1 +1,19 @@
 /* main.scss */
+
+@import 'common';
+
+main{
+  overflow: hidden;
+  clear: both;  //header영역에서 사용된 foat속성이 있다면 float속성 해제
+  > #movie{
+    height: 100vh;
+    background: $line_color_g;
+    > video{width: 100%;}
+  }
+  > #top3{height: 1146px; background: rgb(170, 53, 53);}
+  > #intro{height: 1146px; background: rgb(170, 104, 53);}
+  > #test_drive{height: 1146px; background: rgb(170, 170, 53);}
+  > #event{height: 1146px; background: rgb(53, 170, 53);}
+  > #buy{height: 1146px; background: rgb(53, 121, 170);}
+  > #customer{height: 1146px; background: rgb(133, 53, 170);}
+}
