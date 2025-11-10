@@ -1,6 +1,6 @@
 /* layout.scss */
 
-@import 'common';
+@use 'common' as *;
 
 // body, html{
 //   scroll-behavior: smooth;
@@ -46,7 +46,7 @@ header nav{
 
 // 우측 고정 내비게이션
 #m_nav{
-  position: fixed; right: 0%;top: 50%;
+  position: fixed; right: 1%;top: 70%;
   transform: translateY(-50%);
   z-index: 1000;
   width: 200px; height: 160px;
@@ -61,7 +61,7 @@ header nav{
       overflow: hidden;
       transition: 0.6s;
 
-      &:first-child{}
+      &:first-child{top: 0px;}
       &:nth-child(2){top: 40px;} 
       &:nth-child(3){top: 80px;} 
       &:nth-child(4){top: 120px;} 
